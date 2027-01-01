@@ -29,7 +29,7 @@ If holding the key does nothing on your keyboard, tap it twice instead.
 
 - **Draw on captures**: pen, highlighter, line, arrow, rectangle, ellipse, text, numbered steps, and a tool that hides details.
 - **GIFs** are written while you record and only store what changed. You can pause, and the finished file is copied, ready to paste.
-- **Text** is read by Windows itself, on your PC, in the languages you have installed. Very small text can come out with mistakes.
+- **Text** is read by Windows itself, on your PC, in the languages you have installed. Very small text can come out with mistakes. The text is copied and opens in a small window that stays until you close it, where you can change it, copy a part or search the web.
 - **Pin** a capture on top of everything. Scroll to resize it, double-click to close it.
 - **Colors**: press C before selecting to copy the color under the mouse.
 
@@ -39,7 +39,7 @@ Glint sends nothing anywhere by itself. "Search the web" opens a Google search i
 
 **Settings > About > Check for updates** downloads a newer version, puts it in place and restarts Glint. It only installs files that carry the same signature as below, for exactly that version.
 
-The popup after copying or saving can be switched off in the settings. Problems are still shown.
+The popup after copying or saving and the window with copied text each have their own switch in the settings. Problems are still shown.
 
 ## Administrator rights
 
